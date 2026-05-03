@@ -1,0 +1,33 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# --- ML Models & Data ---
+*.pth
+*.pt
+*.bin
+*.h5
+kaggle.json
+data/
+outputs/
+
+# --- Notebooks ---
+*.ipynb
+backend/notebook/
+.ipynb_checkpoints/
+
+# --- Environments & Secrets ---
+.env
+venv/
+.venv/
+env/
+ENV/
+
+# --- IDEs & OS ---
+.vscode/
+.idea/
+.DS_Store
+*.swp
